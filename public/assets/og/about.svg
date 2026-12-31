@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#312e81"/></linearGradient><linearGradient id="a"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="315" r="250" fill="#8b5cf6" opacity=".12"/>
+  <text x="75" y="100" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">01 / PROFILE</text>
+  <text x="75" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="78" font-weight="800">Tentang Saya</text>
+  <rect x="75" y="322" width="230" height="9" rx="5" fill="url(#a)"/>
+  <text x="75" y="390" fill="#e0e7ff" font-family="Arial,sans-serif" font-size="34" font-weight="600">Abdul Kader</text>
+  <text x="75" y="438" fill="#a5b4fc" font-family="Arial,sans-serif" font-size="25">Full Stack Developer · Systems Architect</text>
+  <g transform="translate(910 170)" fill="none" stroke="#c4b5fd" stroke-width="12">
+    <circle cx="100" cy="100" r="82"/><path d="M100 18v164M18 100h164"/><circle cx="100" cy="100" r="22" fill="#818cf8" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d1a"/><stop offset="1" stop-color="#17143d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#a5b4fc"><path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/><path d="M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"/></g>
+  <circle cx="1030" cy="85" r="220" fill="#6d28d9" opacity=".18"/>
+  <rect x="62" y="58" width="58" height="58" rx="16" fill="url(#accent)"/>
+  <text x="91" y="99" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="34" font-weight="800">AK</text>
+  <text x="148" y="96" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">PORTFOLIO</text>
+  <text x="62" y="320" fill="#fff" font-family="Arial,sans-serif" font-size="74" font-weight="800">ABDUL KADER</text>
+  <rect x="62" y="348" width="390" height="8" rx="4" fill="url(#accent)"/>
+  <text x="62" y="405" fill="#dbeafe" font-family="Arial,sans-serif" font-size="35" font-weight="600">Full Stack Developer</text>
+  <text x="62" y="452" fill="#a5b4fc" font-family="Arial,sans-serif" font-size="25">Web · Mobile · IoT · Cloud · AI</text>
+  <g transform="translate(950 340)">
+    <rect width="150" height="150" rx="34" fill="#fff" opacity=".06" stroke="#c4b5fd" stroke-width="2"/>
+    <path d="M38 108V62l37-25 37 25v46" fill="none" stroke="#67e8f9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 37v71M38 62h74" fill="none" stroke="#a78bfa" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

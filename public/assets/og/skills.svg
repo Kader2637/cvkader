@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#130f22"/><stop offset="1" stop-color="#312e81"/></linearGradient><linearGradient id="a"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".1" fill="#c4b5fd"><circle cx="160" cy="520" r="5"/><circle cx="220" cy="520" r="5"/><circle cx="280" cy="520" r="5"/><circle cx="340" cy="520" r="5"/><circle cx="400" cy="520" r="5"/><circle cx="460" cy="520" r="5"/><circle cx="520" cy="520" r="5"/></g>
+  <text x="75" y="100" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">04 / EXPERTISE</text>
+  <text x="75" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="78" font-weight="800">Keahlian</text>
+  <rect x="75" y="322" width="220" height="9" rx="5" fill="url(#a)"/>
+  <text x="75" y="390" fill="#ede9fe" font-family="Arial,sans-serif" font-size="34" font-weight="600">Full Stack &amp; Modern Technology</text>
+  <text x="75" y="438" fill="#a5b4fc" font-family="Arial,sans-serif" font-size="25">Laravel · React · Next.js · Cloud · IoT</text>
+  <g transform="translate(900 220)" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 140l70-70 55 55 85-85" stroke="#34d399"/><path d="M230 40v70h-70" stroke="#a78bfa"/>
+  </g>
+</svg>

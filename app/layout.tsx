@@ -34,10 +34,11 @@ export const metadata = {
     siteName: "Abdul Kader Portfolio",
     images: [
       {
-        url: "/assets/foto/logo.png",
+        url: "/assets/og/home.jpg",
         width: 1200,
         height: 630,
-        alt: "Abdul Kader Portfolio Preview",
+        alt: "Abdul Kader — Full Stack Developer",
+        type: "image/jpeg",
       },
     ],
     locale: "id_ID",
@@ -48,7 +49,7 @@ export const metadata = {
     title: "Abdul Kader — Full Stack Developer & Digital Solutions Expert",
     description:
       "Portfolio profesional Abdul Kader — spesialis web, backend, dan DevOps.",
-    images: ["/assets/foto/logo.png"],
+    images: ["/assets/og/home.jpg"],
     creator: "@abdulkader",
   },
   icons: {

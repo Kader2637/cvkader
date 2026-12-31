@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#4c1d95"/></linearGradient><linearGradient id="a"><stop stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="930" y="-80" width="250" height="250" rx="60" fill="#ec4899" opacity=".12" transform="rotate(20 1055 45)"/>
+  <text x="75" y="100" fill="#f9a8d4" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">05 / SELECTED WORK</text>
+  <text x="75" y="285" fill="#fff" font-family="Arial,sans-serif" font-size="78" font-weight="800">Portfolio</text>
+  <rect x="75" y="322" width="210" height="9" rx="5" fill="url(#a)"/>
+  <text x="75" y="390" fill="#fae8ff" font-family="Arial,sans-serif" font-size="34" font-weight="600">Web · Mobile · IoT · AI · Game</text>
+  <text x="75" y="438" fill="#d8b4fe" font-family="Arial,sans-serif" font-size="25">Solusi Digital yang Dikerjakan dengan Teliti</text>
+  <g transform="translate(900 205)">
+    <rect x="0" y="0" width="220" height="155" rx="18" fill="#fff" opacity=".07" stroke="#f0abfc" stroke-width="8"/>
+    <rect x="25" y="25" width="170" height="105" rx="8" fill="#a78bfa" opacity=".25"/>
+    <circle cx="110" cy="78" r="28" fill="#f472b6"/>
+  </g>
+</svg>
