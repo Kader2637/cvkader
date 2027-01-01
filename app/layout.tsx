@@ -25,12 +25,13 @@ export const metadata = {
     "Portfolio",
     "Huawei Developer APAC",
   ],
-  authors: [{ name: "Abdul Kader", url: "https://abdkader.my.id" }],
+  authors: [{ name: "Abdul Kader", url: "https://www.abdkader.cv" }],
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Abdul Kader — Full Stack Developer & Digital Solutions Expert",
     description:
       "Eksplorasi karya, pengalaman, dan keahlian Abdul Kader dalam pengembangan web modern & solusi digital.",
-    url: "https://abdkader.my.id",
+    url: "https://www.abdkader.cv",
     siteName: "Abdul Kader Portfolio",
     images: [
       {
@@ -57,7 +58,7 @@ export const metadata = {
     shortcut: "/assets/foto/favicon.png",
     apple: "/assets/foto/favicon.png",
   },
-  metadataBase: new URL("https://abdkader.my.id"),
+  metadataBase: new URL("https://www.abdkader.cv"),
 };
 
 export default function RootLayout({
@@ -69,7 +70,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Abdul Kader",
-    url: "https://abdkader.my.id/",
+    url: "https://www.abdkader.cv/",
     jobTitle: "Full Stack Developer",
     description:
       "Software Engineer berfokus pada Laravel, React, Next.js, Cloud/DevOps, dan IoT.",

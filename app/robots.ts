@@ -5,6 +5,6 @@ export default function robots() {
       allow: "/",
       disallow: "/private/", 
     },
-    sitemap: "https://abdkader.my.id/sitemap.xml",
+    sitemap: "https://www.abdkader.cv/sitemap.xml",
   };
 }
